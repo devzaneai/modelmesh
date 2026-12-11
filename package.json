@@ -1,0 +1,41 @@
+{
+  "name": "modelmesh",
+  "version": "1.0.0",
+  "description": "Open-weights P2P AI model explorer, Transmission seeding manager, and multimodal local AI studio for macOS, Linux, and Windows.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/devzaneai/modelmesh.git"
+  },
+  "scripts": {
+    "dev": "tsx watch server/index.ts",
+    "dev:client": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "index": "tsx server/run-indexer.ts",
+    "start": "tsx server/index.ts",
+    "build:mac": "./macos/build-app.sh",
+    "build:dmg": "./macos/build-dmg.sh"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/cors": "^2.8.18",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.4",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
